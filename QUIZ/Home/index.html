@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster | Home</title>
+
+   
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/*navbar css */
+
+nav{
+
+    background:#1e3a8a;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+    position:sticky;
+
+    top:0;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+}
+
+nav ul li{
+
+    margin-left:30px;
+
+}
+
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:#FFD700;
+
+}
+
+/* hero section css */
+
+.hero{
+
+    height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+
+    background:linear-gradient(135deg,#2563eb,#60a5fa);
+
+    color:white;
+
+}
+
+.hero h1{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:30px;
+
+}
+
+.buttons{
+
+    margin-top:40px;
+
+}
+
+.btn{
+
+    text-decoration:none;
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    border-radius:8px;
+
+    margin:10px;
+
+    font-size:18px;
+
+    transition:.4s;
+
+}
+
+.user-btn{
+
+    background:white;
+
+    color:#2563eb;
+
+}
+
+.user-btn:hover{
+
+    background:#FFD700;
+
+    color:black;
+
+}
+
+.admin-btn{
+
+    background:#111827;
+
+    color:white;
+
+}
+
+.admin-btn:hover{
+
+    background:#FFD700;
+
+    color:black;
+
+}
+
+
+/*  footer css  */
+
+footer{
+
+    background:#1e3a8a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+    </style>
+</head>
+
+<body>
+
+<!-- navbar -->
+
+<nav>
+    <div class="logo">
+        QuizMaster
+    </div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- hero section-->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Welcome to QuizMaster</h1>
+
+        <p>
+            Test your knowledge with exciting multiple-choice quizzes.
+            Learn, compete, and improve your skills.
+        </p>
+
+        <div class="buttons">
+
+            <a href="../User/login.php" class="btn user-btn">
+                User Login
+            </a>
+
+            <a href="../Admin/admin_login.php" class="btn admin-btn">
+                Admin Login
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+ 
+<!-- footer -->
+
+<footer>
+
+    <p>
+        © 2026 QuizMaster | All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>

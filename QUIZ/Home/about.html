@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster | Home</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#f5f7fb;
+            min-height:100vh;
+            display:flex;
+            flex-direction:column;
+        }
+
+        /* Main Content(this make footer in bottom) */
+        main{
+            flex:1;
+        }
+
+        /* navbar css */
+
+        nav{
+            background:#1e3a8a;
+            color:white;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:18px 8%;
+            position:sticky;
+            top:0;
+        }
+
+        .logo{
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+        }
+
+        nav ul li{
+            margin-left:30px;
+        }
+
+        nav ul li a{
+            color:white;
+            text-decoration:none;
+            font-size:17px;
+            transition:.3s;
+        }
+
+        nav ul li a:hover{
+            color:#FFD700;
+        }
+
+        /*about css */
+
+        .about{
+            padding:80px 10%;
+            text-align:center;
+            background:white;
+        }
+
+        .about h2{
+            font-size:40px;
+            margin-bottom:20px;
+            color:#1e3a8a;
+        }
+
+        .about p{
+            max-width:900px;
+            margin:auto;
+            font-size:18px;
+            line-height:35px;
+            color:#444;
+        }
+
+        /* footer css */
+
+        footer{
+            background:#1e3a8a;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:auto;
+        }
+
+        footer p{
+            font-size:16px;
+        }
+
+        /* it makes page responsive */
+
+        @media(max-width:768px){
+
+            nav{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            nav ul{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            nav ul li{
+                margin:10px 0;
+            }
+
+            .about h2{
+                font-size:30px;
+            }
+
+            .about p{
+                font-size:16px;
+                line-height:28px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<main>
+
+    <!--navbar -->
+
+    <nav>
+
+        <div class="logo">
+            QuizMaster
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!--about -->
+
+    <section id="about" class="about">
+
+        <h2>About QuizMaster</h2>
+
+        <p>
+            QuizMaster is a web-based MCQ Quiz Management System developed using
+            HTML, CSS, JavaScript, PHP, and MySQL. Users can register, log in,
+            participate in quizzes, and view their scores. Administrators can
+            manage questions, monitor results, and maintain the entire quiz
+            system efficiently.
+        </p>
+
+    </section>
+
+</main>
+
+<!--footer -->
+
+<footer>
+
+    <p>
+        &copy; @ 2026 QuizMaster | All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
